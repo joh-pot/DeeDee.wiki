@@ -141,6 +141,6 @@ Below is the benchmarks performed against the highly popular `Mediatr` library.
 | Mediatr | 337.21 ns | 10.659 ns | 30.583 ns |  5.59 |    0.80 | 0.1106 |     - |     - |     464 B |
 ```
 
-`DeeDee` is almost **6x** faster and allocates almost **20x** less.
+**DeeDee** is almost **6x** faster and allocates almost **20x** less.
 
 
