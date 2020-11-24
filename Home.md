@@ -1,4 +1,3 @@
-# Home
 **DeeDee** is a high performance, low memory library used for dispatching and handing of in-process requests. It allows you to create a pipeline of actions that can be performed on these requests and supports short circuiting.
 
 ## Requirements
